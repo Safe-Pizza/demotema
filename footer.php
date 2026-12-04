@@ -7,7 +7,7 @@
                 </div>
                 <div class="footer-navigation">
                     <nav id="footer-menu">
-                        <?php wp_nav_menu(["theme_location" => "footer-menu"]); ?>
+                        <?php wp_nav_menu(["theme_location" => "footer_menu"]); ?>
                     </nav>
                 </div>
             </div>

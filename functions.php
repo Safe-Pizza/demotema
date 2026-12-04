@@ -15,4 +15,4 @@ add_theme_support('post-thumbnails');
 
 //Storlekar
 add_image_size('square-product-large', 570, 570, array('center', 'center'));
-add_image_size('square-product-small', 250 , 250, array('center', 'center'));
+add_image_size('square-product-small', 450 , 450, array('center', 'center'));

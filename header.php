@@ -25,7 +25,7 @@
             </div>
             <div class="top-navigation">
                 <nav id="main-menu">
-                    <?php wp_nav_menu(["theme_location" => "main-menu"]); ?>
+                    <?php wp_nav_menu(["theme_location" => "main_menu"]); ?>
                 </nav>
             </div>
         </header>
