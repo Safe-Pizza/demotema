@@ -40,6 +40,7 @@ header {
 #main-menu li {
     display: inline-block;
     margin-right: -5px;
+    border-bottom: 2px solid #ffffff00;
 }
 
 #main-menu a {
@@ -48,13 +49,12 @@ header {
     padding: 1em;
     text-align: center;
     color: #22304A;
-    border-bottom: 2px solid #ffffff00;
     font-size: 1.6rem;
     font-weight: 600;
 }
 
-#main-menu a:hover,
-#main-menu a.active-link {
+#main-menu li:hover,
+#main-menu .current_page_item {
     border-bottom-color: #22304A;
 }
 
