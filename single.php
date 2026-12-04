@@ -15,7 +15,7 @@
                         if (has_post_thumbnail()) {
                         ?>
                             <div class="image-container">
-                                <?php the_post_thumbnail('square-product-large'); ?>
+                                <?php the_post_thumbnail('rectangle-news-large'); ?>
                                 <?php the_content(); ?>
                             </div>
                         <?php

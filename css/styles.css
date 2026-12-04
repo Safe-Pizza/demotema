@@ -131,22 +131,22 @@ section.products img {
 }
 
 /*article types with different background colors*/
-.article-product {
+.category-article-product {
     border: 10px solid #CDB4DB;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
-.article-news {
+.category-article-news {
     border: 10px solid #FFE5A0;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
-.article-sustainability {
+.category-article-sustainability {
     border: 10px solid #B8E0D2;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
-.article-personal {
+.category-personal {
     border: 10px solid #C4D0FA;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }

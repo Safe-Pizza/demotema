@@ -1,0 +1,34 @@
+<?php get_header(); ?>
+<main>
+    <div class="top-section">
+        <section>
+            <h2>Nyheter</h2>
+            <p>Här kan du läsa de senaste nyheterna om Pluppa och våra produkter.</p>
+        </section>
+    </div>
+    <div class="div-section">
+        <section class="grid-col2">
+            <?php
+            if (have_posts()) {
+                while (have_posts()) {
+                    the_post();
+            ?>
+                    <article <?php post_class(); ?>>
+                        <?php if (has_post_thumbnail()) {
+
+                            the_post_thumbnail('rectangle-news-small');
+                        } ?>
+                        <h3><?php the_title(); ?></h3>
+                        <span class="date"><?php echo get_the_date(); ?></span>
+                        <?php the_excerpt(); ?>
+                        <p><a class="" href="<?php the_permalink(); ?>">Läs mer...</a></p>
+                    </article>
+
+            <?php
+                }
+            }
+            ?>
+        </section>
+    </div>
+</main>
+<?php get_footer(); ?>
