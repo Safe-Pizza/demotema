@@ -17,8 +17,9 @@
                 </div>
             </div>
         </footer>
-    </div>
-    <script type="module" src="./js/main.js"></script>
-</body>
+        </div>
+        <script type="module" src="./js/main.js"></script>
+        <?php wp_footer(); ?>
+        </body>
 
-</html>
+        </html>
