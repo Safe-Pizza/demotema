@@ -248,27 +248,31 @@ footer {
 
 /*GRID SETTINGS*/
 
-.div-section {
+.div-section,
+.grid-col1 {
     display: grid;
     grid-template-columns: 1fr;
 }
 
-.div-section section {
+.grid-col2 {
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-column: span 2;
     gap: 2em;
 }
 
-.div-section section h3 {
+.grid-col3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-column: span 2;
+    gap: 2em;
+}
+
+.grid-col2 h3 {
     grid-column: span 2;
 }
 
-.div-section section.products {
-    grid-template-columns: 1fr 1fr 1fr;
-}
-
-.div-section section.products h3 {
+.grid-col3 h3 {
     grid-column: span 3;
 }
 

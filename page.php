@@ -1,7 +1,7 @@
 <?php get_header(); ?>
 <main>
     <div class="top-section">
-        <section>
+        <section class="grid-col2">
             <?php
             if (have_posts()) {
                 while (have_posts()) {

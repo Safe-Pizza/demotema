@@ -9,7 +9,7 @@
 
     </div>
     <div class="div-section">
-        <section>
+        <section class="grid-col2">
             <?php
             query_posts('category_name=info-block-1-startsida&posts_per_page=1');
             if (have_posts()) {
@@ -36,7 +36,7 @@
         </section>
     </div>
     <div class="div-section">
-        <section>
+        <section class="grid-col2">
             <?php
             query_posts('category_name=info-block-2-startsida&posts_per_page=1');
             if (have_posts()) {
