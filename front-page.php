@@ -10,45 +10,56 @@
     </div>
     <div class="div-section">
         <section>
-            <div class="image-container">
-                <img src="<?= get_template_directory_uri(); ?>/images/products/klicker-2x2.png" alt="Bild på en klicker med fyra tangenter">
-            </div>
-            <div>
-                <h3>Så funkar det</h3>
-                <ol>
-                    <li><strong>Välj storlek.</strong> Från en liten klicker med fyra tangenter till en maxi
-                        med
-                        tolv.</li>
-                    <li><strong>Designa knapparna.</strong> Sätt bokstäver, siffror, tecken eller emojis på
-                        varje tangent och välj färg.</li>
-                    <li><strong>Vi printar och skickar. </strong> Din klicker 3D-printas i Sverige och är
-                        hos
-                        dig inom en vecka.</li>
-                </ol>
-            </div>
-        </section>
+            <?php
+            query_posts('category_name=info-block-1-startsida&posts_per_page=1');
+            if (have_posts()) {
+                while (have_posts()) {
+                    the_post();
 
+                    //Kontroll bild
+                    if (has_post_thumbnail()) {
+            ?>
+                        <div class="image-container">
+                            <?php the_post_thumbnail('square-product-large'); ?>
+                        </div>
+                        <div>
+                            <h3><?php the_title(); ?></h3>
+                            <?php the_content(); ?>
+                        </div>
+
+            <?php
+                    }
+                }
+            }
+            ?>
+
+        </section>
     </div>
     <div class="div-section">
         <section>
-            <div>
-                <h3>Därför pluppa</h3>
-                <ul>
-                    <li><strong>Helt din egen. </strong> Ingen klicker blir den andra lik. Skriv ditt namn,
-                        ditt
-                        favoritord eller bara en rad glada emojis.</li>
-                    <li><strong>Skön att klicka på</strong> Varje tangent har ett mjukt, tillfredsställande
-                        klick som lugnar händerna.</li>
-                    <li><strong>Snällare material. </strong> Vi printar i växtbaserad PLA och återvinner all
-                        spill.</li>
-                    <li><strong>Gjord för alla. </strong> Pluppa passar på skrivbordet, i skolan, på mötet
-                        och i
-                        fickan.</li>
-                </ul>
-            </div>
-            <div class="image-container">
-                <img src="<?= get_template_directory_uri(); ?>/images/products/klicker-rad-1.png" alt="Bild på en klicker med en tangent">
-            </div>
+            <?php
+            query_posts('category_name=info-block-2-startsida&posts_per_page=1');
+            if (have_posts()) {
+                while (have_posts()) {
+                    the_post();
+
+                    //Kontroll bild
+                    if (has_post_thumbnail()) {
+            ?>
+                        <div>
+                            <h3><?php the_title(); ?></h3>
+                            <?php the_content(); ?>
+                        </div>
+                        <div class="image-container">
+                            <?php the_post_thumbnail('square-product-large'); ?>
+                        </div>
+
+            <?php
+                    }
+                }
+            }
+            ?>
+
         </section>
     </div>
 </main>
