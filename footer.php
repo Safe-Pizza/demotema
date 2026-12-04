@@ -6,13 +6,7 @@
                 </div>
                 <div class="footer-navigation">
                     <nav id="footer-menu">
-                        <ul>
-                            <li><a href="index.html">Startsida</a></li>
-                            <li><a href="news.html">Nyheter</a></li>
-                            <li><a href="about.html">Om oss</a></li>
-                            <li><a href="contact.html">Kontakt</a></li>
-                            <li><a href="ai.html">AI</a></li>
-                        </ul>
+                        <?php wp_nav_menu(["theme_location" => "footer-menu"]); ?>
                     </nav>
                 </div>
             </div>
