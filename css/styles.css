@@ -1,0 +1,450 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    font-size: 62.5%;
+}
+
+body {
+    margin: 0 auto;
+    background-color: #FAF8F5;
+    color: #22304A;
+    line-height: 1.6;
+    font-family: "Poppins", sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em;
+}
+
+.logo {
+    max-width: 25%;
+}
+
+.logo img {
+    width: 100%;
+    height: auto;
+}
+
+/*navigation*/
+/*main navigation menu styles*/
+#main-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+#main-menu li {
+    display: inline-block;
+    margin-right: -5px;
+}
+
+#main-menu a {
+    display: block;
+    text-decoration: none;
+    padding: 1em;
+    text-align: center;
+    color: #22304A;
+    border-bottom: 2px solid #ffffff00;
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+#main-menu a:hover,
+#main-menu a.active-link {
+    border-bottom-color: #22304A;
+}
+
+/*footer navigation menu styles*/
+#footer-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#footer-menu li {
+    display: inline-block;
+    margin-right: -5px;
+}
+
+#footer-menu a {
+    display: block;
+    text-decoration: none;
+    padding: 1em;
+    text-align: center;
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 1.6rem;
+}
+
+#footer-menu a:hover {
+    text-decoration: underline;
+}
+
+.wrapper-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 5em;
+    padding: 2em;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+}
+
+main li {
+    margin-bottom: 0.5em;
+    font-size: 1.6rem;
+}
+
+article {
+    display: flex;
+    flex-direction: column;
+    background-color: #FFFFFF;
+    margin-bottom: 2em;
+    padding: 2em;
+    border-radius: 10px;
+}
+
+article img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid #e3e3e3;
+    margin-bottom: 1em;
+}
+
+section.products img {
+    max-width: 75%;
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid #e3e3e3;
+    margin-bottom: 1em;
+    align-self: center;
+}
+
+/*article types with different background colors*/
+.article-product {
+    border: 10px solid #CDB4DB;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.article-news {
+    border: 10px solid #FFE5A0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.article-sustainability {
+    border: 10px solid #B8E0D2;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.article-personal {
+    border: 10px solid #C4D0FA;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+article span {
+    text-transform: uppercase;
+    font-size: 2rem;
+}
+
+article span.price {
+    font-size: 2.4rem;
+    color: #22304A;
+    display: block;
+    margin-bottom: 0.5em;
+}
+
+/*FORM SETTINGS*/
+
+main label {
+    font-size: 1.6rem;
+    display: block;
+    margin-bottom: 0.2em;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
+    font-size: 2rem;
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 0.5rem;
+    margin-bottom: 2rem;
+    color: #000000;
+    background-color: #FAF8F5;
+    border-radius: 5px;
+    border: 1px solid #B0B0B0;
+    box-shadow: 2px 0px 2px rgba(0, 0, 0, 0.1);
+}
+
+textarea {
+    font-size: 2rem;
+    padding: 10px;
+    width: 100%;
+    height: 300px;
+    box-sizing: border-box;
+    margin-top: 0.5rem;
+    margin-bottom: 2rem;
+    color: #000000;
+    background-color: #FAF8F5;
+    border-radius: 5px;
+    border: 1px solid #B0B0B0;
+    box-shadow: 2px 0px 2px rgba(0, 0, 0, 0.1);
+}
+
+/*BUTTON SETTINGS*/
+button {
+    font-size: 1.6rem;
+    padding: 15px 20px;
+    background-color: #22304A;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #22304ae0;
+}
+
+button:active {
+    background-color: #22304A;
+}
+
+/* Footer styles */
+footer {
+    padding: 1em;
+    background-color: #22304A;
+    color: #FFFFFF;
+    margin-top: 2em;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-content p {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.top-section {
+    display: block;
+}
+
+/*GRID SETTINGS*/
+
+.div-section {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.div-section section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-column: span 2;
+    gap: 2em;
+}
+
+.div-section section h3 {
+    grid-column: span 2;
+}
+
+.div-section section.products {
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.div-section section.products h3 {
+    grid-column: span 3;
+}
+
+.image-container img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Utility classes */
+.hidden {
+    visibility: hidden;
+}
+
+.display-none {
+    display: none;
+}
+
+/* FONT CLASSES */
+/* Baloo 2 font class */
+.baloo-2-regular {
+    font-family: "Baloo 2", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Poppins font classes */
+.poppins-regular {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.poppins-light {
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.poppins-semibold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+/*FONT SIZES */
+h1 {
+    font-size: 0.2rem;
+    width: 0.2rem;
+}
+
+h2 {
+    font-size: 4.6rem;
+}
+
+h3 {
+    font-size: 3.8rem;
+}
+
+article h3 {
+    font-size: 3rem;
+}
+
+h4 {
+    font-size: 3.4rem;
+}
+
+h5 {
+    font-size: 3rem;
+}
+
+h6 {
+    font-size: 2.6rem;
+}
+
+p {
+    font-size: 1.8rem;
+    max-width: 65ch;
+}
+
+/*FONT STYLES */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Baloo 2", sans-serif;
+    font-weight: 500;
+    margin-top: 0.4em;
+    margin-bottom: 0.5em;
+}
+
+@media screen and (max-width: 900px) {
+
+    /*GRID SETTINGS TABLET*/
+    .div-section section.products {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .div-section section.products h3 {
+        grid-column: span 2;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .wrapper-content {
+        padding: 0;
+    }
+
+    /*NAVIGATION SETTINGS MOBILE*/
+    header {
+        flex-wrap: wrap;
+    }
+
+    #hamburger-menu {
+        display: inline-block;
+        cursor: pointer;
+        margin-right: 3em;
+    }
+
+    .top-navigation {
+        display: none;
+        width: 100%;
+    }
+
+    #main-menu {
+        display: block;
+        width: 100%;
+        order: 3;
+    }
+
+    #main-menu ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .bar {
+        width: 35px;
+        height: 5px;
+        border-radius: 5px;
+        background-color: black;
+        margin: 6px 0;
+    }
+
+    #footer-menu ul {
+        display: flex;
+        flex-direction: column;
+        align-self: center;
+        margin-right: 2em;
+    }
+
+    #footer-menu a {
+        font-size: 1.4rem;
+    }
+
+    /*GRID SETTINGS MOBILE*/
+    .div-section section {
+        grid-template-columns: 1fr;
+    }
+
+    .div-section section h3 {
+        grid-column: span 1;
+    }
+
+    .div-section section.products {
+        grid-template-columns: 1fr;
+    }
+
+    .div-section section.products h3 {
+        grid-column: span 1;
+    }
+
+    /*FONT SIZES MOBILE*/
+    p {
+        font-size: 1.6rem;
+    }
+}
