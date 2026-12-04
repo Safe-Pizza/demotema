@@ -1,8 +1,6 @@
 <?php get_header(); ?>
 <div class="top-section">
     <section>
-        <h2>Nyheter</h2>
-        <p>Här kan du läsa de senaste nyheterna om Pluppa och våra produkter.</p>
     </section>
 </div>
 <div class="div-section">

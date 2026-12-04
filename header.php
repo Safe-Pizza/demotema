@@ -25,13 +25,7 @@
             </div>
             <div class="top-navigation">
                 <nav id="main-menu">
-                    <ul>
-                        <li><a href="index.html">Startsida</a></li>
-                        <li><a href="products.html">Produkter</a></li>
-                        <li><a href="news.html" class="active-link">Nyheter</a></li>
-                        <li><a href="about.html">Om oss</a></li>
-                        <li><a href="contact.html">Kontakt</a></li>
-                    </ul>
+                    <?php wp_nav_menu(["theme_location" => "main-menu"]); ?>
                 </nav>
             </div>
         </header>
