@@ -1,0 +1,32 @@
+<?php get_header(); ?>
+<main>
+    <div class="top-section">
+        <section>
+            <h2>Produkter</h2>
+            <p>Här kan du läsa om våra produkter och hitta den perfekta klickern för dig.</p>
+        </section>
+    </div>
+    <div class="div-section">
+        <section class="grid-col3">
+            <?php
+            if (have_posts()) {
+                while (have_posts()) {
+                    the_post();
+            ?>
+                    <article <?php post_class(); ?>>
+                        <?php if (has_post_thumbnail()) {
+
+                            the_post_thumbnail('square-product-small');
+                        } ?>
+                        <h3><?php the_title(); ?></h3>
+                        <?php the_content(); ?>
+                    </article>
+
+            <?php
+                }
+            }
+            ?>
+        </section>
+    </div>
+</main>
+<?php get_footer(); ?>
