@@ -1,7 +1,8 @@
+        </div>
         <footer>
             <div class="footer-content">
                 <div class="footer-logo">
-                    <img src="./images/logo/pluppa-logo-vit.svg" alt="" width="200" height="50">
+                    <img src="<?= get_template_directory_uri(); ?>/images/logo/pluppa-logo-vit.svg" alt="" width="200" height="50">
                     <p>&copy; 2026 Pluppa AB. Fiktivt företag för stressrelief.</p>
                 </div>
                 <div class="footer-navigation">
