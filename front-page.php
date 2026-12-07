@@ -1,5 +1,14 @@
 <?php get_header(); ?>
 <main>
+    <?php if (is_active_sidebar('frontpage-alert-widget')) : ?>
+
+        <div class="div-section">
+            <div class="alert-widget">
+                <?php dynamic_sidebar('frontpage-alert-widget'); ?>
+            </div>
+        </div>
+
+    <?php endif; ?>
     <div class="top-section">
         <section>
             <h2>Bygg din alldeles egna klicker</h2>

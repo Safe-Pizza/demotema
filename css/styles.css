@@ -203,7 +203,7 @@ textarea {
     box-shadow: 2px 0px 2px rgba(0, 0, 0, 0.1);
 }
 
-/*CONTACT FORM 7 KLASS, MEDDELANDE RUTAN*/
+/*CONTACT FORM 7 KLASS, MEDDELANDE RUTAN, WORDPRESS SPECIFIKT*/
 .wpcf7-response-output {
     font-size: 2rem;
 }
@@ -253,6 +253,13 @@ footer {
 
 .top-section {
     display: block;
+}
+
+/*WORDPRESS SPECIFIKT*/
+.alert-widget {
+    padding: 2em;
+    border-radius: 10px;
+    background-color: #FFB5A7;
 }
 
 /*GRID SETTINGS*/

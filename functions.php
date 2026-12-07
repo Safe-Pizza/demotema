@@ -18,3 +18,19 @@ add_image_size('square-product-large', 570, 570, array('center', 'center'));
 add_image_size('square-product-small', 450 , 450, array('center', 'center'));
 add_image_size('rectangle-news-large', 1200 , 800, array('center', 'center'));
 add_image_size('rectangle-news-small', 600 , 400, array('center', 'center'));
+
+//Aktivera widget area
+add_action('widgets_init', 'alert_widget_init');
+
+function alert_widget_init() {
+
+    register_sidebar([
+        'name'          => 'Varning på startsidan',
+        'id'            => 'frontpage-alert-widget',
+        'before_widget' => '<div>',
+        'after_widget'  => '</div>',
+        'before_title'  => '<h2>',
+        'after_title'   => '</h2>',
+    ]);
+
+}
