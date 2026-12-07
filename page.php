@@ -1,7 +1,7 @@
 <?php get_header(); ?>
 <main>
-    <div class="top-section">
-        <section class="grid-col2">
+    <div class="div-section">
+        <section>
             <?php
             if (have_posts()) {
                 while (have_posts()) {
@@ -9,16 +9,11 @@
 
             ?>
                     <h2><?php the_title(); ?></h2>
-
-        </section>
-    </div>
-    <div class="div-section">
-        <section>
-            <?php the_content(); ?>
-    <?php
+                    <?php the_content(); ?>
+            <?php
                 }
             }
-    ?>
+            ?>
         </section>
     </div>
 </main>
