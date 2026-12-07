@@ -19,6 +19,7 @@
                             the_post_thumbnail('square-product-small');
                         } ?>
                         <h3><?php the_title(); ?></h3>
+                        <span class="price"><?php echo get_post_meta(get_the_ID(), "price", true) ?>:-</span>
                         <?php the_content(); ?>
                     </article>
 
