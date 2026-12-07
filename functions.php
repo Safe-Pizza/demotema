@@ -39,3 +39,12 @@ function alert_widget_init() {
 add_action( 'after_setup_theme', function () {
     add_theme_support( 'title-tag' );
 } );
+
+add_action( 'init', function () {
+// Webbansvarig: som redaktör, d.v.s. inlägg + sidor
+    $redaktor = get_role( 'editor' );
+    add_role( 'webbansvarig', 'Webbansvarig', $redaktor ? $redaktor->capabilities : array( 'read' => true ) );
+// Produktansvarig: som skribent, d.v.s. inlägg (produkter och nyheter)
+    $skribent = get_role('author');
+    add_role( 'produktansvarig', 'Produktansvarig', $skribent ? $skribent->capabilities : array( 'read' => true ) );
+} );
