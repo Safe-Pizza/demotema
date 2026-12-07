@@ -7,7 +7,7 @@
         </section>
     </div>
     <div class="div-section">
-        <section class="grid-col2">
+        <div class="grid-col2">
             <?php
             if (have_posts()) {
                 while (have_posts()) {
@@ -28,7 +28,7 @@
                 }
             }
             ?>
-        </section>
+        </div>
     </div>
 </main>
 <?php get_footer(); ?>
