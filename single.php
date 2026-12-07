@@ -21,7 +21,7 @@
                             <?php
                             $link = get_category_by_slug("news");
                             ?>
-                            <p><a href="<?php echo get_category_link($link->term_id) ?>"><- Tillbaka till Nyheter</a></p>
+                            <p><a href="<?php echo get_category_link($link->term_id) ?>" class="text-link"><- Tillbaka till Nyheter</a></p>
 
                         <?php
                         }

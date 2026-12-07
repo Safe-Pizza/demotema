@@ -255,7 +255,7 @@ footer {
     display: block;
 }
 
-/*WORDPRESS SPECIFIKT*/
+/*WORDPRESS WIDGET*/
 .alert-widget {
     padding: 2em;
     border-radius: 10px;
@@ -333,6 +333,14 @@ footer {
     font-family: "Poppins", sans-serif;
     font-weight: 600;
     font-style: normal;
+}
+
+a.text-link {
+    color:#22304A;
+}
+
+a.text-link:visited {
+    color: #005c5a;
 }
 
 /*FONT SIZES */

@@ -21,7 +21,7 @@
                         <h3><?php the_title(); ?></h3>
                         <span class="date"><?php echo get_the_date(); ?></span>
                         <?php the_excerpt(); ?>
-                        <p><a href="<?php the_permalink(); ?>">Läs mer...</a></p>
+                        <p><a href="<?php the_permalink(); ?>" class="text-link">Läs mer...</a></p>
                     </article>
 
             <?php
