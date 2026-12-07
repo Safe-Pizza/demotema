@@ -203,6 +203,11 @@ textarea {
     box-shadow: 2px 0px 2px rgba(0, 0, 0, 0.1);
 }
 
+/*CONTACT FORM 7 KLASS, MEDDELANDE RUTAN*/
+.wpcf7-response-output {
+    font-size: 2rem;
+}
+
 /*BUTTON SETTINGS*/
 input[type="submit"],
 button {
@@ -215,10 +220,12 @@ button {
     cursor: pointer;
 }
 
+input[type="submit"]:hover,
 button:hover {
     background-color: #22304ae0;
 }
 
+input[type="submit"]:active,
 button:active {
     background-color: #22304A;
 }
