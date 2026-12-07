@@ -16,8 +16,13 @@
                         ?>
                             <div class="image-container">
                                 <?php the_post_thumbnail('rectangle-news-large'); ?>
-                                <?php the_content(); ?>
                             </div>
+                            <?php the_content(); ?>
+                            <?php
+                            $link = get_category_by_slug("news");
+                            ?>
+                            <p><a href="<?php echo get_category_link($link->term_id) ?>"><- Tillbaka till Nyheter</a></p>
+
                         <?php
                         }
                         ?>
