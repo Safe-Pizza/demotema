@@ -13,7 +13,7 @@
         <header>
             <div class="logo">
                 <a href="<?php echo get_home_url(); ?>">
-                    <img src="<?= get_template_directory_uri(); ?>/images/logo/pluppa-logo.svg" alt="" width="200" height="100">
+                    <img src="<?= get_template_directory_uri(); ?>/images/logo/pluppa-logo.svg" alt="till startsidan" width="200" height="100">
                 </a>
                 <h1 class="site-title hidden">Pluppa</h1>
             </div>
