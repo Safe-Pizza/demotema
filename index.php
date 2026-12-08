@@ -1,4 +1,5 @@
 <?php get_header(); ?>
+<!-- Fallback för alla sidor om ingen specifik finns -->
 <main>
     <div class="top-section">
         <section>

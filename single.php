@@ -1,4 +1,5 @@
 <?php get_header(); ?>
+<!-- Mall för single post -->
 <main>
     <div class="div-section">
         <section class="grid-col1">

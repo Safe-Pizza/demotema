@@ -1,5 +1,7 @@
 <?php get_header(); ?>
+<!-- Startsida -->
 <main>
+    <!-- Widget område -->
     <?php if (is_active_sidebar('frontpage-alert-widget')) : ?>
 
         <div class="div-section">
@@ -20,7 +22,7 @@
     <div class="div-section">
         <section class="grid-col2">
             <?php
-            query_posts('category_name=info-block-1-startsida&posts_per_page=1');
+            query_posts('category_name=info-block-1-startsida&posts_per_page=1'); //Filtrerad loop för startsidan
             if (have_posts()) {
                 while (have_posts()) {
                     the_post();
@@ -47,7 +49,7 @@
     <div class="div-section">
         <section class="grid-col2">
             <?php
-            query_posts('category_name=info-block-2-startsida&posts_per_page=1');
+            query_posts('category_name=info-block-2-startsida&posts_per_page=1'); //Filtrerad loop för startsidan
             if (have_posts()) {
                 while (have_posts()) {
                     the_post();

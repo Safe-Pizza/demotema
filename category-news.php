@@ -1,4 +1,5 @@
 <?php get_header(); ?>
+<!-- Nyhetssidan, kategorisida för news-slug -->
 <main>
     <div class="top-section">
         <section>

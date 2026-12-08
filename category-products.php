@@ -1,4 +1,5 @@
 <?php get_header(); ?>
+<!-- Produktsidan, kategorisida för products-slug -->
 <main>
     <div class="top-section">
         <section>

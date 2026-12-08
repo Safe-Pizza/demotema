@@ -1,4 +1,5 @@
 <?php get_header(); ?>
+<!-- Om oss sidan -->
 <main>
     <div class="top-section">
         <section>
@@ -20,14 +21,14 @@
         <section class="grid-col2">
             <h3>Personalen</h3>
             <?php
-            $personal = new WP_Query([
+            $personal = new WP_Query([ //Filter för allt inom kategori personal
                 'post_type'      => 'post',
                 'category_name'  => 'personal',
                 'posts_per_page' => -1,
                 'post_status'    => 'publish',
             ]);
 
-            if ($personal->have_posts()) {
+            if ($personal->have_posts()) { //Loop med filter för slug personal
                 while ($personal->have_posts()) {
                     $personal->the_post();
             ?>

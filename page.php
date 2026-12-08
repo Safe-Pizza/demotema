@@ -1,4 +1,5 @@
 <?php get_header(); ?>
+<!-- Mall för page -->
 <main>
     <div class="div-section">
         <section>
