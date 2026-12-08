@@ -21,6 +21,7 @@ header {
 
 .logo {
     max-width: 25%;
+    padding-left: 2em;
 }
 
 .logo img {
@@ -28,11 +29,17 @@ header {
     height: auto;
 }
 
+.logo a {
+    color: #22304A;
+    text-decoration: none;
+}
+
 /*navigation*/
 /*main navigation menu styles*/
 .top-navigation {
     align-self: flex-start;
 }
+
 #main-menu ul {
     list-style: none;
     padding: 0;
@@ -349,8 +356,7 @@ a.text-link:visited {
 
 /*FONT SIZES */
 h1 {
-    font-size: 0.2rem;
-    width: 0.2rem;
+    font-size: 6rem;
 }
 
 h2 {
@@ -393,6 +399,11 @@ h6 {
     font-weight: 500;
     margin-top: 0.4em;
     margin-bottom: 0.5em;
+}
+
+.site-title {
+    font-size: 0.2rem;
+    width: 0.2rem;
 }
 
 @media screen and (max-width: 900px) {

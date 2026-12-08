@@ -13,9 +13,18 @@
         <header>
             <div class="logo">
                 <a href="<?php echo get_home_url(); ?>">
-                    <img src="<?= get_template_directory_uri(); ?>/images/logo/pluppa-logo.svg" alt="till startsidan" width="200" height="100">
+                    <!-- Om logo finns uppladdad skriv ut (Customizing - Site Identity - Logo) annars text med site title -->
+                    <?php
+                    $custom_logo_id = get_theme_mod('custom_logo');
+                    $logo = wp_get_attachment_image_src($custom_logo_id, 'full');
+                    if (has_custom_logo()) {
+                        echo '<img src="' . esc_url($logo[0]) . '" alt="till startsidan">';
+                        echo '<h1 class="site-title hidden">' . get_bloginfo('name') . '</h1>';
+                    } else {
+                        echo '<h1>' . get_bloginfo('name') . '</h1>';
+                    }
+                    ?>
                 </a>
-                <h1 class="site-title hidden">Pluppa</h1>
             </div>
             <!-- Hamburgermeny för mobil navigation -->
             <div id="hamburger-menu" class="display-none">

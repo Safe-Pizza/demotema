@@ -10,6 +10,18 @@ function register_my_menus()
     ));
 }
 
+//Lägger till och aktivierar custom logo
+function themename_custom_logo_setup() {
+	$defaults = array(
+		'height'               => 158,
+		'width'                => 630,
+		'flex-height'          => true,
+		'flex-width'           => true,
+	);
+	add_theme_support( 'custom-logo', $defaults );
+}
+add_action( 'after_setup_theme', 'themename_custom_logo_setup' );
+
 //Aktivera utvald bild
 add_theme_support('post-thumbnails');
 
