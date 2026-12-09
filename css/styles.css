@@ -406,7 +406,7 @@ h6 {
     width: 0.2rem;
 }
 
-@media screen and (max-width: 900px) {
+@media screen and (min-width: 701px) and (max-width: 900px) {
 
     /*GRID SETTINGS TABLET*/
     .grid-col3 {
@@ -414,7 +414,7 @@ h6 {
     }
 
     #main-menu a {
-        font-size: 1.4rem !important;
+        font-size: 1.4rem;
     }
 
     #footer-menu a {
@@ -456,7 +456,7 @@ h6 {
     }
 
     #main-menu a {
-        font-size: 1.6rem !important;
+        font-size: 1.6rem;
     }
 
     .bar {
