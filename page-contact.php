@@ -19,7 +19,7 @@
     <!-- Kontaktformulär, Plugin Contact Form 7 -->
  <div class="div-section">
      <div>
-         <?php echo do_shortcode('[contact-form-7 id="47b62b6" title="Contact message form"]'); ?>
+         <?php echo do_shortcode('[contact-form-7 id="cc183e9" title="Contact message form"]'); ?>
      </div>
  </div>
  </main>
