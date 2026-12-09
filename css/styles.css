@@ -64,7 +64,8 @@ header {
 }
 
 #main-menu li:hover,
-#main-menu .current_page_item {
+#main-menu .current_page_item,
+#main-menu .current-menu-item {
     border-bottom-color: #22304A;
 }
 
