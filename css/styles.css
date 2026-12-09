@@ -413,6 +413,10 @@ h6 {
         grid-template-columns: 1fr 1fr;
     }
 
+    #main-menu a {
+        font-size: 1.4rem !important;
+    }
+
     #footer-menu a {
         font-size: 1.4rem;
     }
@@ -449,6 +453,10 @@ h6 {
         display: flex;
         flex-direction: column;
         align-items: center;
+    }
+
+    #main-menu a {
+        font-size: 1.6rem !important;
     }
 
     .bar {
